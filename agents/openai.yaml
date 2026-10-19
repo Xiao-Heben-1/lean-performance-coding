@@ -1,0 +1,3 @@
+interface:
+  display_name: "防止gpt6 防御式编程skill"
+  short_description: "性能优先、限制猜测性防御设计，控制修改范围并避免未经要求的测试"
